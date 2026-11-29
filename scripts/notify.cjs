@@ -60,7 +60,7 @@ async function getAccessToken() {
   return data.access_token;
 }
 
-async function sendPush(accessToken, title, body) {
+async function sendPush(accessToken, title, body, data = { screen: 'notifications' }) {
   const res = await fetch(
     `https://fcm.googleapis.com/v1/projects/${serviceAccount.project_id}/messages:send`,
     {
@@ -77,7 +77,7 @@ async function sendPush(accessToken, title, body) {
             priority: 'high',
             notification: { channel_id: 'murshid_updates', sound: 'default' },
           },
-          data: { screen: 'notifications' },
+          data,
         },
       }),
     }
@@ -154,7 +154,11 @@ async function latestVersion() {
     const version = await latestVersion();
     if (version) {
       if (!firstRun && state.updateVersion && version !== state.updateVersion) {
-        pending.push({ title: `إصدار جديد من مرشد: ${version}`, body: 'افتح التطبيق لتثبيت التحديث.' });
+        pending.push({
+          title: `إصدار جديد من مرشد: ${version}`,
+          body: 'اضغط هنا لتثبيت التحديث.',
+          data: { screen: 'update', type: 'update', version },
+        });
       }
       next.updateVersion = version;
     }
@@ -177,7 +181,7 @@ async function latestVersion() {
     let sent = 0;
     let failed = 0;
     for (const item of items) {
-      if (await sendPush(accessToken, item.title, item.body)) sent += 1;
+      if (await sendPush(accessToken, item.title, item.body, item.data)) sent += 1;
       else failed += 1;
     }
     console.log(`Sent ${sent} notification(s), ${failed} failed, ${pending.length} change(s).`);
