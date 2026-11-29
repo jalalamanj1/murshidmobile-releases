@@ -1,10 +1,10 @@
 {
-  "version": "3.14.5",
-  "versionCode": 53,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.14.5.apk",
-  "notes": "تحديث مرشد",
-  "publishedAt": "2026-11-29T19:49:10.059Z",
-  "size": 6374826,
-  "sha256": "5dff131693f374c54af412b4dd1b6105dc7f023b1e08a636135bf0b6546403d8",
+  "version": "3.15.1",
+  "versionCode": 55,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.15.1.apk",
+  "notes": "تحديث مرشد: إصلاح تلميح الضغط المطوّل في الخطة المجانية",
+  "publishedAt": "2026-11-29T21:20:53.919Z",
+  "size": 6378706,
+  "sha256": "e1977a99d477d90f8e359f3d2495aaaf6ea2385ba2393eb5ff976fbf1940eb3a",
   "mandatory": false
 }
