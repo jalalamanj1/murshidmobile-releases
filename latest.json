@@ -1,10 +1,10 @@
 {
-  "version": "3.10.0",
-  "versionCode": 40,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.10.0.apk",
+  "version": "3.11.0",
+  "versionCode": 41,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.11.0.apk",
   "notes": "تحديث مرشد",
-  "publishedAt": "2026-11-29T07:23:14.243Z",
-  "size": 6366303,
-  "sha256": "62081cf7ec9b2b65d51d16b5132cca378169c41a6e177a544ac0387d8ddf3801",
+  "publishedAt": "2026-11-29T07:32:12.369Z",
+  "size": 6366287,
+  "sha256": "63dca9ad697bbb24818c8f5363c1217e883f4663167c98605f61f97f29843b0e",
   "mandatory": false
 }
