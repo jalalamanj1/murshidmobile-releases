@@ -1,10 +1,10 @@
 {
-  "version": "3.15.6",
-  "versionCode": 60,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.15.6.apk",
-  "notes": "تحديث مرشد: قوائم داخلية، تبويب الشهادات، دعم التطبيق، وتعبئة تذييل النشاط اليومي",
-  "publishedAt": "2026-11-30T13:02:30.352Z",
-  "size": 6628415,
-  "sha256": "710c8a32d6e5c311f74cb4e4742d7436f0ce47695f68646a86e13955c897ca14",
+  "version": "3.16.0",
+  "versionCode": 64,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.16.0.apk",
+  "notes": "تحديث مرشد: تمت إضافة تبويب الشهادات مع تحسينات في التطبيق، وإصلاح استخراج الأغلفة بصيغة PDF.",
+  "publishedAt": "2026-11-30T17:38:00.874Z",
+  "size": 7031238,
+  "sha256": "8b25cb404b5b692fe2b9465bc69bbd9d4110d48a019f15b2d16a592284ef9e40",
   "mandatory": false
 }
