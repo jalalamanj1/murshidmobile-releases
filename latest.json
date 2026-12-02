@@ -2,9 +2,9 @@
   "version": "3.19.1",
   "versionCode": 79,
   "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.19.1.apk",
-  "notes": "المهام والتذكيرات أصبحت متاحة في النسخة الكاملة فقط، مع ويدجت جديدة للمهام والإجراءات السريعة، وأيقونة إشعارات جديدة، وتحسينات في نوافذ الحذف والتنبيهات.",
+  "notes": "هذا التحديث إلزامي: الإصدارات السابقة ستتوقف عن العمل. حدّث الآن للمتابعة.",
   "publishedAt": "2026-12-02T16:40:29.038Z",
   "size": 7186663,
   "sha256": "509dbb0b6e666609198248aa3a2a68d82e0347e49f6bca8ddfb4b76fcf636175",
-  "mandatory": false
+  "mandatory": true
 }
