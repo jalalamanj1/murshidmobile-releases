@@ -1,10 +1,10 @@
 {
-  "version": "3.19.1",
-  "versionCode": 79,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.19.1.apk",
-  "notes": "هذا التحديث إلزامي: الإصدارات السابقة ستتوقف عن العمل. حدّث الآن للمتابعة.",
-  "publishedAt": "2026-12-02T16:40:29.038Z",
-  "size": 7186663,
-  "sha256": "509dbb0b6e666609198248aa3a2a68d82e0347e49f6bca8ddfb4b76fcf636175",
+  "version": "3.19.11",
+  "versionCode": 89,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.19.11.apk",
+  "notes": "تحديث 3.19.11: قسم التقارير مع أغلفة التقارير، الدعم وإرسال البلاغات، استعادة النسخ الاحتياطي تلقائياً، تحسين الإعدادات والتذكيرات، وإصلاح تصميم النوافذ.",
+  "publishedAt": "2026-12-04T15:03:19.755Z",
+  "size": 7253104,
+  "sha256": "431741effe1b6a75db4623415f86ed49c4f748ab4d9d334704ad98f18c8f1af0",
   "mandatory": true
 }
