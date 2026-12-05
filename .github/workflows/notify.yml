@@ -1,6 +1,10 @@
 name: Murshid push notifications
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'latest.json'
   schedule:
     - cron: '*/5 * * * *'
   workflow_dispatch:

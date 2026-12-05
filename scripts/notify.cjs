@@ -2,7 +2,8 @@
 /**
  * Scheduled watcher: compares the three public repos + latest release with the
  * saved state and sends one FCM message per new item to the "murshid-updates"
- * topic. Runs from GitHub Actions every ~5 minutes.
+ * topic. Runs immediately when latest.json is pushed, with a 5-minute cron as
+ * a fallback.
  */
 const fs = require('fs');
 const crypto = require('crypto');
