@@ -1,10 +1,10 @@
 {
-  "version": "3.19.14",
-  "versionCode": 92,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.19.14.apk",
-  "notes": "تحديث 3.19.14: الأرشيف في المزيد، أرشفة الخريجين وجميع السجلات عند بدء العام الدراسي، النسخ الاحتياطي يشمل الأرشيف والملفات، قلم الاستيراد والتصدير، قوائم منسدلة داخل التطبيق، وخانات نص لخيار أخرى في جميع السجلات.",
-  "publishedAt": "2026-12-05T01:08:24.606Z",
-  "size": 7576117,
-  "sha256": "528324280f4b60ed514d52cab0b0f8f4786182de247f5aec4e73700a2278aee5",
+  "version": "3.19.15",
+  "versionCode": 93,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.19.15.apk",
+  "notes": "تحديث 3.19.15: خلفيات شاشات البداية والتسجيل مدمجة داخل التطبيق مع تلاشي الصورة والنص معاً، قفل التقرير الشامل وأغلفة التقارير للنسخة الكاملة، إصلاح إضافة الطالب، وإضافة الشعب أ-و.",
+  "publishedAt": "2026-12-05T12:14:00.978Z",
+  "size": 8654141,
+  "sha256": "f9d184c043e70bc530e7872b30e9bbb51e140aec907d7423fdf51392792b7930",
   "mandatory": true
 }
