@@ -1,10 +1,10 @@
 {
-  "version": "3.19.15",
-  "versionCode": 93,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.19.15.apk",
-  "notes": "تحديث 3.19.15: خلفيات شاشات البداية والتسجيل مدمجة داخل التطبيق مع تلاشي الصورة والنص معاً، قفل التقرير الشامل وأغلفة التقارير للنسخة الكاملة، إصلاح إضافة الطالب، وإضافة الشعب أ-و.",
-  "publishedAt": "2026-12-05T12:14:00.978Z",
-  "size": 8654141,
-  "sha256": "f9d184c043e70bc530e7872b30e9bbb51e140aec907d7423fdf51392792b7930",
+  "version": "3.19.16",
+  "versionCode": 94,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.19.16.apk",
+  "notes": "تحديث 3.19.16: التنبيهات أصبحت تفاعلية مع الانتقال إلى الأغلفة والمكتبة وفتح الروابط وعرض النص الكامل، إضافة مركز التواصل مع أولياء الأمور، مسح المستندات وربطها بالطالب، وقفل الأغلفة والتواصل للنسخة الكاملة.",
+  "publishedAt": "2026-12-06T15:59:44.481Z",
+  "size": 8660346,
+  "sha256": "652fde3608690f4b063fe9430f04e41827c8c1f7696b22d52f3d612459601d75",
   "mandatory": true
 }
