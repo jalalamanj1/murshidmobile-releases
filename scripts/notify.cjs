@@ -112,13 +112,23 @@ async function listRepoFiles(repo) {
 }
 
 async function latestVersion() {
-  const res = await fetch(
-    `https://raw.githubusercontent.com/${OWNER}/murshidmobile-releases/refs/heads/main/latest.json?t=${Date.now()}`,
-    { cache: 'no-store' }
-  );
-  if (!res.ok) return null;
-  const data = await res.json();
-  return typeof data.version === 'string' ? data.version : null;
+  const fetchVersion = async (url) => {
+    const res = await fetch(`${url}?t=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) return null;
+    const data = await res.json();
+    return typeof data.version === 'string' ? data.version : null;
+  };
+
+  // `refs/heads/main` is always fresh; plain `main` may still serve GitHub's
+  // cached copy. Do not announce a release until both agree, otherwise users
+  // get a notification while their app still sees the previous manifest.
+  const [fresh, cached] = await Promise.all([
+    fetchVersion(`https://raw.githubusercontent.com/${OWNER}/murshidmobile-releases/refs/heads/main/latest.json`),
+    fetchVersion(`https://raw.githubusercontent.com/${OWNER}/murshidmobile-releases/main/latest.json`),
+  ]);
+
+  if (fresh && cached && fresh !== cached) return null;
+  return cached || fresh;
 }
 
 (async () => {
