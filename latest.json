@@ -1,10 +1,10 @@
 {
-  "version": "3.19.17",
-  "versionCode": 95,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.19.17.apk",
-  "notes": "تحديث 3.19.17: إصلاح ظهور التحديث فوراً بعد وصول الإشعار، واستخدام رابط نسخة محدث لبيانات التحديث.",
-  "publishedAt": "2026-12-06T16:05:59.067Z",
-  "size": 8660309,
-  "sha256": "479287902000ecbd0064ce9eaa5ac229a627fef1c6c4dc35ceb689128308894d",
+  "version": "3.19.18",
+  "versionCode": 96,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.19.18.apk",
+  "notes": "تحديث 3.19.18: فحص موثوق لبيانات التحديث عبر GitHub API حتى يظهر التحديث فوراً دون انتظار التخزين المؤقت.",
+  "publishedAt": "2026-12-06T16:11:39.848Z",
+  "size": 8660662,
+  "sha256": "1cb18171505af9f5bdc704bea91aecd48888e6f3bae29442e1bb894fe48f87a2",
   "mandatory": true
 }
