@@ -113,7 +113,7 @@ async function listRepoFiles(repo) {
 
 async function latestVersion() {
   const res = await fetch(
-    `https://raw.githubusercontent.com/${OWNER}/murshidmobile-releases/main/latest.json?t=${Date.now()}`,
+    `https://raw.githubusercontent.com/${OWNER}/murshidmobile-releases/refs/heads/main/latest.json?t=${Date.now()}`,
     { cache: 'no-store' }
   );
   if (!res.ok) return null;
