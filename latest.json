@@ -1,10 +1,10 @@
 {
-  "version": "3.21.0",
-  "versionCode": 103,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.21.0.apk",
-  "notes": "بحث شامل في التطبيق، تنبيهات منبثقة داخل التطبيق، إعدادات نغمة الإشعارات، رقم الهاتف والبريد في الملف الشخصي، حفظ النشاط الصوتي فوراً، تحسين شريط الحالة",
-  "publishedAt": "2026-12-07T18:14:52.856Z",
-  "size": 8926036,
-  "sha256": "0bd0f83f632829986b653ab1f0d5b395fb64d0aeb4b6bd45757b6a50549288ec",
+  "version": "3.21.1",
+  "versionCode": 104,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.21.1.apk",
+  "notes": "تحسين الواجهة: شريط علوي أخضر يمتد خلف شريط الحالة، شعار شفاف، توافق كامل مع الوضع الداكن وإصلاح إبراز القوائم",
+  "publishedAt": "2026-12-07T18:54:36.546Z",
+  "size": 9107512,
+  "sha256": "33a5adea1b41e9ba188905a565e943db80efafd502a74c35935547d6df15c586",
   "mandatory": true
 }
