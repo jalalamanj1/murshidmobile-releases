@@ -1,10 +1,10 @@
 {
-  "version": "3.21.1",
-  "versionCode": 104,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.21.1.apk",
-  "notes": "تحسين الواجهة: شريط علوي أخضر يمتد خلف شريط الحالة، شعار شفاف، توافق كامل مع الوضع الداكن وإصلاح إبراز القوائم",
-  "publishedAt": "2026-12-07T18:54:36.546Z",
-  "size": 9107512,
-  "sha256": "33a5adea1b41e9ba188905a565e943db80efafd502a74c35935547d6df15c586",
+  "version": "3.21.6",
+  "versionCode": 109,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.21.6.apk",
+  "notes": "تحسينات الاستقرار: تبديل الأقسام بدون اهتزاز، شريط حالة ثابت، نوافذ التنبيه كاملة، وإغلاق التنبيه بزر واحد",
+  "publishedAt": "2026-12-07T20:43:55.199Z",
+  "size": 9108016,
+  "sha256": "f427ef92ee1c91fbdd14777a60557fea4150b9f8e06e97d83bf9ecef7a3ef551",
   "mandatory": true
 }
