@@ -1,10 +1,10 @@
 {
-  "version": "3.21.6",
-  "versionCode": 109,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.21.6.apk",
-  "notes": "تحسينات الاستقرار: تبديل الأقسام بدون اهتزاز، شريط حالة ثابت، نوافذ التنبيه كاملة، وإغلاق التنبيه بزر واحد",
-  "publishedAt": "2026-12-07T20:43:55.199Z",
-  "size": 9108016,
-  "sha256": "f427ef92ee1c91fbdd14777a60557fea4150b9f8e06e97d83bf9ecef7a3ef551",
+  "version": "3.21.19",
+  "versionCode": 122,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.21.19.apk",
+  "notes": "تحسينات في تصميم التطبيق ووظائفه: نافذة اشتراك جديدة، استيراد الطلبة من الملفات المشتركة، مزامنة التنبيهات فورياً، وتحسينات في الإشعارات والواجهة.",
+  "publishedAt": "2026-12-08T19:06:35.702Z",
+  "size": 9114203,
+  "sha256": "0c0a8edf783a0cbd4b28e9696194dd685b3c7ff36271ac7bfb58f7d30a5cd3af",
   "mandatory": true
 }
