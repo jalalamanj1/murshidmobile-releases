@@ -1,10 +1,10 @@
 {
-  "version": "3.22.1",
-  "versionCode": 135,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.22.1.apk",
-  "notes": "إصلاح بقاء الإشعارات على الشاشة بعد ربط أو إلغاء ربط Google وإنشاء النسخة الاحتياطية، وتحسينات في الاستقرار.",
-  "publishedAt": "2026-12-11T21:00:31.093Z",
-  "size": 9146063,
-  "sha256": "c568ef284d6b4734a8a8bfbcaf61dba8e329f819a3a211001d321a47908b15fe",
+  "version": "3.22.2",
+  "versionCode": 136,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.22.2.apk",
+  "notes": "تحسينات في الاستقرار وتسريع وصول التحديثات إلى جميع المستخدمين.",
+  "publishedAt": "2026-12-11T18:11:04.052Z",
+  "size": 9145995,
+  "sha256": "5c770ef0921cf3c6da10b523b579e43bc534152b09afd07ef5d750191006ef1f",
   "mandatory": true
 }
