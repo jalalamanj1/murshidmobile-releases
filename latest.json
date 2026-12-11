@@ -1,10 +1,10 @@
 {
-  "version": "3.21.19",
-  "versionCode": 122,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.21.19.apk",
-  "notes": "تحسينات في تصميم التطبيق ووظائفه: نافذة اشتراك جديدة، استيراد الطلبة من الملفات المشتركة، مزامنة التنبيهات فورياً، وتحسينات في الإشعارات والواجهة.",
-  "publishedAt": "2026-12-08T19:06:35.702Z",
-  "size": 9114203,
-  "sha256": "0c0a8edf783a0cbd4b28e9696194dd685b3c7ff36271ac7bfb58f7d30a5cd3af",
+  "version": "3.22.0",
+  "versionCode": 134,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.22.0.apk",
+  "notes": "ما الجديد:\n• ربط حساب Google للنسخ الاحتياطي\n• إضافة التقويم والتذكير بالعطل الرسمية\n• تحسينات في واجهة الاستخدام\n• زيادة أمان التطبيق",
+  "publishedAt": "2026-12-11T20:45:44.610Z",
+  "size": 9146119,
+  "sha256": "2aef89dc0d384cf64527fc2d1a1a3ab13a902bda377b1172a4474a97d77d27ca",
   "mandatory": true
 }
