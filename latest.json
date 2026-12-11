@@ -1,10 +1,10 @@
 {
-  "version": "3.22.0",
-  "versionCode": 134,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.22.0.apk",
-  "notes": "ما الجديد:\n• ربط حساب Google للنسخ الاحتياطي\n• إضافة التقويم والتذكير بالعطل الرسمية\n• تحسينات في واجهة الاستخدام\n• زيادة أمان التطبيق",
-  "publishedAt": "2026-12-11T20:45:44.610Z",
-  "size": 9146119,
-  "sha256": "2aef89dc0d384cf64527fc2d1a1a3ab13a902bda377b1172a4474a97d77d27ca",
+  "version": "3.22.1",
+  "versionCode": 135,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.22.1.apk",
+  "notes": "إصلاح بقاء الإشعارات على الشاشة بعد ربط أو إلغاء ربط Google وإنشاء النسخة الاحتياطية، وتحسينات في الاستقرار.",
+  "publishedAt": "2026-12-11T21:00:31.093Z",
+  "size": 9146063,
+  "sha256": "c568ef284d6b4734a8a8bfbcaf61dba8e329f819a3a211001d321a47908b15fe",
   "mandatory": true
 }
