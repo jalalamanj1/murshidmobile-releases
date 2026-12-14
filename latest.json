@@ -1,10 +1,10 @@
 {
-  "version": "3.22.3",
-  "versionCode": 137,
-  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.22.3.apk",
-  "notes": "تحسينات وإصلاحات: أزرار حفظ وإلغاء في نموذج الطالب، إصلاح عرض التقويم الشهري، وإصلاح حفظ الإشعارات في نافذة التنبيهات.",
-  "publishedAt": "2026-12-12T16:35:52.559Z",
-  "size": 9148367,
-  "sha256": "8d4285e4bda127b5224732701d8296ea356c99787c07583995a493e13eef0e84",
+  "version": "3.22.21",
+  "versionCode": 155,
+  "apkUrl": "https://raw.githubusercontent.com/jalalamanj1/murshidmobile-releases/main/Murshid-Phone-3.22.21.apk",
+  "notes": "تحسينات الأخبار: نافذة كتابة المنشور تملأ الشاشة بعد إغلاق لوحة المفاتيح وزر النشر بجانب زر الإرفاق، عرض المزيد للنصوص الطويلة، تعديل وحذف منشورك وتعليقك، الإبلاغ عن منشورات وتعليقات الآخرين، نوافذ سفلية تُغلق بالسحب، تذكيرات صوتية تعمل بكلمات تذكير وذكرني ومنبه وتنبيه، تحديثات التقويم والأرشيف.",
+  "publishedAt": "2026-12-15T00:00:00.000Z",
+  "size": 9151412,
+  "sha256": "8e5c257136a42fb2209370db33f37a6d029549dba5b2b28f076c191c30ef0ed2",
   "mandatory": true
 }
