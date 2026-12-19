@@ -10,6 +10,20 @@ const crypto = require('crypto');
 
 const STATE_FILE = 'notify-state.json';
 const TOPIC = 'murshid-updates';
+
+/**
+ * Current app builds subscribe to exactly one tone topic (plus a plan topic)
+ * and drop the legacy "murshid-updates" topic. Update announcements must go to
+ * every tone topic so each phone receives one, with the channel that carries
+ * its chosen notification sound. The legacy topic is kept for older builds
+ * that have not updated yet.
+ */
+const UPDATE_TARGETS = [
+  { topic: 'murshid-updates-tone-male', channel: 'murshid_updates_male_v7' },
+  { topic: 'murshid-updates-tone-female', channel: 'murshid_updates_female_v7' },
+  { topic: 'murshid-updates-tone-system', channel: 'murshid_updates_system_v7' },
+  { topic: TOPIC, channel: 'murshid_updates' },
+];
 const OWNER = 'jalalamanj1';
 const REPOS = [
   { key: 'letters', name: 'murshidletters', label: 'مخاطبة جديدة في مخاطبات التربية' },
@@ -61,33 +75,42 @@ async function getAccessToken() {
   return data.access_token;
 }
 
-async function sendPush(accessToken, title, body, data = { screen: 'notifications' }) {
-  const res = await fetch(
-    `https://fcm.googleapis.com/v1/projects/${serviceAccount.project_id}/messages:send`,
-    {
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${accessToken}`,
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        message: {
-          topic: TOPIC,
-          notification: { title, body },
-          android: {
-            priority: 'high',
-            notification: { channel_id: 'murshid_updates', sound: 'default' },
-          },
-          data,
+async function sendPush(
+  accessToken,
+  title,
+  body,
+  data = { screen: 'notifications' },
+  targets = [{ topic: TOPIC, channel: 'murshid_updates' }]
+) {
+  let ok = true;
+  for (const { topic, channel } of targets) {
+    const res = await fetch(
+      `https://fcm.googleapis.com/v1/projects/${serviceAccount.project_id}/messages:send`,
+      {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${accessToken}`,
+          'Content-Type': 'application/json',
         },
-      }),
+        body: JSON.stringify({
+          message: {
+            topic,
+            notification: { title, body },
+            android: {
+              priority: 'high',
+              notification: { channel_id: channel, sound: 'default' },
+            },
+            data,
+          },
+        }),
+      }
+    );
+    if (!res.ok) {
+      console.error(`FCM ${topic} ${res.status}: ${await res.text()}`);
+      ok = false;
     }
-  );
-  if (!res.ok) {
-    console.error(`FCM ${res.status}: ${await res.text()}`);
-    return false;
   }
-  return true;
+  return ok;
 }
 
 async function listRepoFiles(repo) {
@@ -192,7 +215,10 @@ async function latestVersion() {
     let sent = 0;
     let failed = 0;
     for (const item of items) {
-      if (await sendPush(accessToken, item.title, item.body, item.data)) sent += 1;
+      // Update announcements reach every device (all tone topics); library
+      // items keep the legacy single topic.
+      const targets = item.data?.type === 'update' ? UPDATE_TARGETS : undefined;
+      if (await sendPush(accessToken, item.title, item.body, item.data, targets)) sent += 1;
       else failed += 1;
     }
     console.log(`Sent ${sent} notification(s), ${failed} failed, ${pending.length} change(s).`);
